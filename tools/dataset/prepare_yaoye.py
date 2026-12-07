@@ -66,7 +66,7 @@ def voc_xml_to_records(xml_path):
     return width, height, objects
 
 
-def build_split_record(name, difficult, xmin, ymin, xmax, ymax):
+def build_split_record(difficult, xmin, ymin, xmax, ymax):
     """VOC 1-based 坐标 -> COCO xywh（与 mmdet pascal_voc 转换一致）。"""
     x = xmin - 1
     y = ymin - 1
@@ -91,7 +91,7 @@ def convert(file_names, data_root, description):
         ))
         for (cls_name, difficult, xmin, ymin, xmax, ymax) in objects:
             x, y, w, h, difficult = build_split_record(
-                cls_name, difficult, xmin, ymin, xmax, ymax)
+                difficult, xmin, ymin, xmax, ymax)
             annotations.append(dict(
                 id=ann_id,
                 image_id=img_id,
