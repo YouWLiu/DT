@@ -1,0 +1,18 @@
+# mmdet 3.x 实测环境（RTX 5090，Python 3.11）
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.26.4
+# mmcv 的 setup.py 依赖 pkg_resources，新版 setuptools 已移除
+setuptools<81
+wheel
+mmengine==0.10.7
+mmcv==2.1.0
+mmdet==3.3.0
+opencv-python-headless
+pycocotools
+matplotlib
+six
+scipy
+pillow
+rich

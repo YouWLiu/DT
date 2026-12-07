@@ -1,0 +1,12 @@
+.git
+__pycache__/
+*.pyc
+*.egg-info/
+work_dirs/
+data/
+.DS_Store
+*.pth
+dataset/*.zip
+dataset/*.rar
+docs/
+tools/dataset/prepare_yaoye_grouped.py

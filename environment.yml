@@ -1,0 +1,13 @@
+# 实测环境（RTX 5090，CUDA 12.8）
+# mmcv 无 sm_120 预编译轮子，需源码编译（mmdet 3.3.0 要求 mmcv<2.2.0）：
+#   export CUDA_HOME=<CUDA 12.8 工具链>
+#   export FORCE_CUDA=1 MMCV_WITH_OPS=1 TORCH_CUDA_ARCH_LIST="12.0"
+#   pip install mmcv==2.1.0 --no-build-isolation
+name: dt
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
