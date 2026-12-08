@@ -1,6 +1,6 @@
-# 特征差异增强与残差蒸馏网络结合的医药可见光图像异物检测
+# FDE-Net：特征差异增强与残差蒸馏网络结合的医药可见光图像异物检测
 
-*Foreign object detection in pharmaceutical visible-light images using feature difference enhancement and residual distillation network*
+*Foreign object detection in pharmaceutical visible-light images using feature difference enhancement and residual distillation network (FDE-Net)*
 
 [![DOI](https://img.shields.io/badge/DOI-10.11992%2Ftis.202311023-blue)](https://doi.org/10.11992/tis.202311023)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
