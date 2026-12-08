@@ -1,7 +1,7 @@
 # Copyright (c) DT contributors. All rights reserved.
 """残差蒸馏（CrossKD）损失。
 
-从原 YouWLiu/DT 仓库的 mmdet/models/losses/kd_loss.py 逐行移植，仅一处调整：
+从移植来源仓库的 mmdet/models/losses/kd_loss.py 逐行移植，仅一处调整：
 带 ``class_reduction`` 的 KL 散度损失注册名由 ``KnowledgeDistillationKLDivLoss``
 改为 ``KDKLDivLoss``，避免与官方 mmdet 自带的无 class_reduction 版本同名冲突；
 其余逻辑（@weighted_loss 装饰器、softmax 目标、KDQualityFocalLoss 签名）与

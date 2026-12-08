@@ -1,6 +1,6 @@
 # FDE-Net：特征差异增强与残差蒸馏网络结合的医药可见光图像异物检测
 
-*Foreign object detection in pharmaceutical visible-light images using feature difference enhancement and residual distillation network (FDE-Net)*
+*Foreign object detection in pharmaceutical visible-light images using feature difference enhancement and residual distillation network*
 
 [![DOI](https://img.shields.io/badge/DOI-10.11992%2Ftis.202311023-blue)](https://doi.org/10.11992/tis.202311023)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -13,7 +13,7 @@
 
 ## 动态
 
-- **2026.12**：开源训练代码与药液异物数据集，数据集附件见 [Releases](https://github.com/YouWLiu/DT/releases)。
+- **2026.12**：开源训练代码与药液异物数据集，数据集附件见 [Releases](https://github.com/YouWLiu/FDE-Net/releases)。
 
 ## 简介
 
@@ -75,7 +75,7 @@
 ## 数据集
 
 药液异物数据集：灯检机采集的药液图像，单类异物标注。从
-[Releases](https://github.com/YouWLiu/DT/releases) 下载 `yaoye_dataset.zip`
+[Releases](https://github.com/YouWLiu/FDE-Net/releases) 下载 `yaoye_dataset.zip`
 并解压到 `dataset/`。异物示例如下：
 
 <p align="center">

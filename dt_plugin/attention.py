@@ -1,7 +1,7 @@
 # Copyright (c) DT contributors. All rights reserved.
 """注意力模块集合（论文消融实验用的 SE / simAM / CBAM / PSA）。
 
-与原 YouWLiu/DT 仓库的两处差异（移植时按作者要求修正）：
+与原实现相比有两处差异（移植时按作者要求修正）：
 1. 原实现把注意力实例写在 ``forward_single`` 里，每次前向都新建、参数不进
    模型、从不被训练；本实现全部改为注册进模型的正式子模块，可正常训练。
 2. 原实现到处硬编码 ``.to("cuda:0")``，CPU / 多卡场景会出错；本实现统一
